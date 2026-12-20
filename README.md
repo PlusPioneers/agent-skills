@@ -20,6 +20,16 @@ The skill distinguishes native integrations from CLI and MCP adapters, checks pr
 
 Bootstraps the complete skill stack used for the Zenith website work. It provides design, content, architecture, SEO, security, browser testing, and UAT profiles while installing third-party skills from their original repositories at reviewed commits.
 
+### `kdp-coloring-book-pipeline`
+
+Builds Amazon KDP paperback coloring books: Codex CLI page generation, full-size page validation, interior and wraparound cover PDFs, listing and a "save as draft" upload prompt for Claude Desktop. The human always clicks Publish.
+
+### `video-watch`
+
+Lets the agent "watch" a video: yt-dlp download, ffmpeg frame grids and a local faster-whisper transcript, all stored on the project drive.
+
+Workspace notes (MCP connectors, storage layout, working rules): [`docs/workspace-notes.md`](docs/workspace-notes.md).
+
 ## Install
 
 Install globally for Claude Code, Codex, and Kiro:
@@ -62,6 +72,8 @@ Then ask the agent to set up the `full`, `design`, `content`, or `quality` websi
 
 The catalog references third-party projects at their original repositories instead of republishing them. See [`catalog.json`](skills/website-rework-toolkit/references/catalog.json) and [`THIRD_PARTY.md`](THIRD_PARTY.md).
 
+Install the new skills the same way, e.g. `--skill kdp-coloring-book-pipeline --skill video-watch`.
+
 ## Use
 
 Ask the agent to set up, compare, audit, update, or remove the five-tool AI coding toolkit. You can also invoke `ai-coding-toolkit-setup` explicitly from clients that expose skills as commands.
@@ -78,12 +90,21 @@ skills/
 │   │   └── tools.md
 │   └── scripts/
 │       └── detect-environment.mjs
-└── website-rework-toolkit/
+├── website-rework-toolkit/
+│   ├── SKILL.md
+│   ├── references/
+│   │   └── catalog.json
+│   └── scripts/
+│       └── catalog.mjs
+├── kdp-coloring-book-pipeline/
+│   ├── SKILL.md
+│   ├── references/   (listing + upload prompt templates)
+│   └── scripts/      (gen2.sh, build_interior.py, build_cover.py, author_note.txt)
+└── video-watch/
     ├── SKILL.md
-    ├── references/
-    │   └── catalog.json
-    └── scripts/
-        └── catalog.mjs
+    └── scripts/transcribe.py
+docs/
+└── workspace-notes.md
 ```
 
 ## Security
