@@ -28,6 +28,8 @@ jobs:
           grep -q '^name: website-rework-toolkit$' skills/website-rework-toolkit/SKILL.md
           grep -q '^name: kdp-coloring-book-pipeline$' skills/kdp-coloring-book-pipeline/SKILL.md
           grep -q '^name: video-watch$' skills/video-watch/SKILL.md
+          test -f skills/kiro-setup/references/admin-settings.md
+          grep -q '^name: kiro-setup$' skills/kiro-setup/SKILL.md
           python3 -m py_compile skills/kdp-coloring-book-pipeline/scripts/*.py skills/video-watch/scripts/*.py
           bash -n skills/kdp-coloring-book-pipeline/scripts/gen2.sh
       - name: Check detector syntax

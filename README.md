@@ -28,6 +28,10 @@ Builds Amazon KDP paperback coloring books: Codex CLI page generation, full-size
 
 Lets the agent "watch" a video: yt-dlp download, ffmpeg frame grids and a local faster-whisper transcript, all stored on the project drive.
 
+### `kiro-setup`
+
+Administers and uses Kiro on an IAM Identity Center organization: fixes missing models (model governance allowlist), recommends console settings and a lean model catalog, installs and signs in to the Kiro CLI on Windows, finds CLI chat history, and states what Kiro cannot do (image generation).
+
 Workspace notes (MCP connectors, storage layout, working rules): [`docs/workspace-notes.md`](docs/workspace-notes.md).
 
 ## Install
