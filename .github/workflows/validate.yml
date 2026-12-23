@@ -28,6 +28,8 @@ jobs:
           grep -q '^name: website-rework-toolkit$' skills/website-rework-toolkit/SKILL.md
           grep -q '^name: kdp-coloring-book-pipeline$' skills/kdp-coloring-book-pipeline/SKILL.md
           grep -q '^name: video-watch$' skills/video-watch/SKILL.md
+          grep -q '^name: local-image-generation$' skills/local-image-generation/SKILL.md
+          bash -n skills/local-image-generation/scripts/gen.sh
           test -f skills/kiro-setup/references/admin-settings.md
           grep -q '^name: kiro-setup$' skills/kiro-setup/SKILL.md
           python3 -m py_compile skills/kdp-coloring-book-pipeline/scripts/*.py skills/video-watch/scripts/*.py

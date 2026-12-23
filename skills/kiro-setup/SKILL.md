@@ -92,7 +92,7 @@ The IDE's **Session History** panel lists IDE chats only; no way was found to sh
 
 ## 7. Capabilities
 
-- **Image generation: no.** No model in the Kiro catalog generates images (feature requests kirodotdev/Kiro#8867 and kirodotdev/KiroCrew#21217, the latter "parked"). Kiro can *read* images and can draw with code (SVG/HTML/CSS). For real generation add a Power (e.g. Magnific AI from https://kiro.dev/powers/) or an MCP server wrapping an image API.
+- **Image generation: no.** No model in the Kiro catalog generates images (feature requests kirodotdev/Kiro#8867 and kirodotdev/KiroCrew#21217, the latter "parked"). Kiro can *read* images and can draw with code (SVG/HTML/CSS). For free generation use the [local-image-generation](../local-image-generation/SKILL.md) skill (Z-Image Turbo on the local GPU, called from the shell). Paid alternatives: a Power (e.g. Magnific AI from https://kiro.dev/powers/) or an MCP server wrapping an image API.
 - **Mobile:** no Kiro mobile app is known; Kiro Web (Cloud Sessions) runs in a browser.
 - **API keys** (admin setting): let the CLI run without interactive sign-in (scripts, CI, servers). They are long-lived secrets; keep the setting off until needed.
 

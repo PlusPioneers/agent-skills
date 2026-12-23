@@ -24,6 +24,10 @@ Bootstraps the complete skill stack used for the Zenith website work. It provide
 
 Builds Amazon KDP paperback coloring books: Codex CLI page generation, full-size page validation, interior and wraparound cover PDFs, listing and a "save as draft" upload prompt for Claude Desktop. The human always clicks Publish.
 
+### `local-image-generation`
+
+Free local image generation for Kiro and other agents: Z-Image Turbo on stable-diffusion.cpp, tested on a 6 GB laptop GPU (~30 s per image).
+
 ### `video-watch`
 
 Lets the agent "watch" a video: yt-dlp download, ffmpeg frame grids and a local faster-whisper transcript, all stored on the project drive.
